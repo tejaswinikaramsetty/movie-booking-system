@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineBook | Movie Ticket Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon">▶</span> CineBook</a>
+    <nav><a href="#movies">Movies</a><a href="#booking">Book Tickets</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">YOUR MOVIE NIGHT STARTS HERE</p>
+        <h1>Big screen.<br><span>Big moments.</span></h1>
+        <p>Discover movies, choose your seats and book your next cinema experience.</p>
+        <a class="primary-btn" href="#movies">Explore Movies <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="ticket">🎟️</div><div class="film">✦ CINEMA ✦</div></div>
+    </section>
+
+    <section class="section" id="movies">
+      <div class="section-heading"><div><p class="eyebrow">NOW SHOWING</p><h2>Choose your movie</h2></div><span class="small-note">Select a movie to continue</span></div>
+      <div id="movie-list" class="movie-grid"><p>Loading movies...</p></div>
+    </section>
+
+    <section class="booking-section section" id="booking">
+      <div class="section-heading"><div><p class="eyebrow">MAKE IT YOURS</p><h2>Book your tickets</h2></div></div>
+      <div class="booking-layout">
+        <div class="seat-panel">
+          <div class="selection-row">
+            <label>Movie<select id="movie-select"></select></label>
+            <label>Show time<select id="time-select"></select></label>
+          </div>
+          <div class="screen-wrap"><div class="screen"></div><span>SCREEN THIS WAY</span></div>
+          <div id="seat-map" class="seat-map" aria-label="Seat selection"></div>
+          <div class="seat-legend">
+            <span><i class="seat-sample"></i> Available</span><span><i class="seat-sample selected"></i> Selected</span><span><i class="seat-sample booked"></i> Booked</span>
+          </div>
+        </div>
+        <aside class="summary">
+          <h3>Your booking</h3>
+          <p class="summary-movie" id="summary-movie">Select a movie</p>
+          <div class="summary-line"><span>Show</span><strong id="summary-time">—</strong></div>
+          <div class="summary-line"><span>Seats</span><strong id="summary-seats">None</strong></div>
+          <div class="summary-line"><span>Price / ticket</span><strong id="summary-price">₹0</strong></div>
+          <div class="total-line"><span>Total</span><strong id="total-price">₹0</strong></div>
+          <form id="booking-form">
+            <label>Your name<input id="customer-name" type="text" placeholder="Enter your name" required maxlength="60"></label>
+            <label>Mobile number<input id="customer-phone" type="tel" inputmode="numeric" placeholder="10-digit mobile number" pattern="[0-9]{10}" required></label>
+            <button class="primary-btn full" type="submit">Confirm Booking <span>→</span></button>
+          </form>
+          <p class="secure-note">✓ Booking details are saved by the server.</p>
+        </aside>
+      </div>
+      <div id="confirmation" class="confirmation hidden" role="status"></div>
+    </section>
+  </main>
+
+  <footer><strong>CineBook</strong><span>Movie Ticket Booking System • Student Project</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>

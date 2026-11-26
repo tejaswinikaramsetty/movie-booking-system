@@ -1,0 +1,15 @@
+[
+  {
+    "bookingId": "MTB13304688",
+    "name": "tejaswini",
+    "phone": "9391819364",
+    "movieId": 1,
+    "movieTitle": "The Space Adventure",
+    "showTime": "10:00 AM",
+    "seats": [
+      "A3"
+    ],
+    "total": 180,
+    "bookedAt": "2026-11-26T17:15:04.689Z"
+  }
+]
